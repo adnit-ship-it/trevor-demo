@@ -31,6 +31,7 @@ export const productsData: Product[] = [
       "Effective for weight loss",
       "Diabetes management",
       "Prescription required",
+      
     ],
     quiz: null,
     order: 1,
